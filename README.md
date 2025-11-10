@@ -8,3 +8,5 @@
  -💻 Jovem desenvolvedora em formação. Sempre buscando aprender algo novo e melhorar a cada projeto. 
 
  -😊 Inteligente, sou detalhista nas explicações e procuro entender o porquê das coisas.
+
+ 
